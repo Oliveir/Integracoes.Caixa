@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Integracoes.Caixa.Tests/Integracoes.Caixa.Tests.csproj" />
+  <Project Path="Integracoes.Caixa/Integracoes.Caixa.csproj" />
+</Solution>
